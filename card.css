@@ -1,0 +1,198 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --color-primary: #fa8322;
+  --color-secondary: #f07d1e;
+  --fondo: #eed0bb;
+  --color: brown;
+}
+
+body {
+  font-family: sans-serif;
+  line-height: 1.5;
+  background-color: #fff;
+  padding: 2rem;
+  background: #edb872;
+  background: linear-gradient(
+    90deg,
+    rgba(237, 184, 114, 1) 0%,
+    rgba(230, 124, 48, 1) 35%,
+    rgba(186, 113, 67, 1) 100%
+  );
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== Container principal =====*/
+.perfil {
+  width: 400px;
+  /* height: 420px; */
+  border-radius: 10px;
+  margin: 15px auto;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease-in, box-shadow 0.3s ease-in;
+  display: flex;
+}
+
+.perfil:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ==== Subcontainer 1 ====*/
+.subcontainer-1 {
+  flex: 2;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  background-color: #fff;
+  border-radius: 10px 0 0 10px;
+  padding: 2rem 0.5rem;
+}
+
+/* img*/
+.container-img {
+  /* width: 100%;
+  height: 150px;
+  border: 1px solid #000;
+  cursor: pointer;
+  position: relative; */
+  position: relative;
+  width: 150px;
+  height: 150px;
+  margin: 38px auto 0 auto;
+
+  /* ! prueba para el borde con animacion*/
+  .circle {
+    position: absolute;
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 50%;
+    transition: transform 1.5s ease-in-out;
+    /* cursor: pointer; */
+  }
+
+  .circle-1 {
+    width: 156px;
+    height: 156px;
+    top: -3px;
+    left: -3px;
+    border-color: brown brown brown transparent;
+  }
+
+  .circle-2 {
+    width: 162px;
+    height: 162px;
+    top: -6px;
+    left: -6px;
+    border-color: brown transparent brown brown;
+  }
+
+  img {
+    display: block;
+    border-radius: 50%;
+    object-fit: cover;
+
+    /* margin: 0 auto; */
+    /* padding: 1rem; */
+    /* position: relative; */
+  }
+
+  &:hover {
+    cursor: pointer;
+
+    .circle-1 {
+      transform: rotate(360deg);
+    }
+
+    .circle-2 {
+      transform: rotate(-360deg);
+    }
+  }
+}
+
+/* Textos */
+.container-text {
+  text-align: center;
+  padding: 0 0.5rem;
+}
+
+.container-text h2 {
+  color: var(--color);
+  margin-bottom: 20px;
+  font-size: clamp(1.5rem, 2vw + 1rem, 2rem);
+}
+
+.container-text p {
+  color: var(--color);
+}
+
+/* Social */
+.container-social {
+  width: 100%;
+  padding: 0.5rem 0;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.social {
+  font-size: 1.2rem;
+}
+
+.social i:hover {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.5);
+}
+
+.social:nth-child(2) {
+  color: #f00707;
+}
+
+.social:nth-child(3) {
+  color: #069cf3;
+}
+
+.social:last-child {
+  color: #1a1919;
+}
+
+/* ==== Subcontainer 2 ====*/
+.subcontainer-2 {
+  flex: 1;
+  background-color: var(--fondo);
+  border-radius: 0 10px 10px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 0 0.3rem;
+}
+
+.links {
+  text-decoration: none;
+  text-align: center;
+  display: inline-block;
+  width: 6.5rem;
+  border-radius: 30px;
+  padding: 0.6rem 0.3rem;
+  /* background-color: var(--color-secondary); */
+  border: 1px solid brown;
+  color: var(--color);
+  font-size: 1rem;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.links:hover {
+  background-color: var(--color);
+  color: #fff;
+}
