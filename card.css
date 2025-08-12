@@ -24,17 +24,29 @@ body {
     rgba(186, 113, 67, 1) 100%
   );
   background-size: cover;
-  display: flex;
+  /* display: flex;
+  justify-content: center;
+  align-items: center; */
+}
+
+/* ===== Container principal =====*/
+.container-cards {
+  border: 1px solid #f9f9f9;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 0.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 380px));
+  gap: 0.5rem;
   justify-content: center;
   align-items: center;
 }
 
-/* ===== Container principal =====*/
+/* ===== Estilos de card  =====*/
 .perfil {
-  width: 400px;
+  /* width: 400px; */
   /* height: 420px; */
   border-radius: 10px;
-  margin: 15px auto;
   box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
   transition: transform 0.3s ease-in, box-shadow 0.3s ease-in;
   display: flex;
